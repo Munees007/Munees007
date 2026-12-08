@@ -6,7 +6,7 @@
   <text x="440" y="68" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F4F5" text-anchor="end">399</text>
   <circle cx="30" cy="83" r="3" fill="#DC2626"/>
   <text x="42" y="88" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A1A1AA">Commits (last year)</text>
-  <text x="440" y="88" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F4F5" text-anchor="end">143</text>
+  <text x="440" y="88" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F4F5" text-anchor="end">183</text>
   <circle cx="30" cy="103" r="3" fill="#DC2626"/>
   <text x="42" y="108" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A1A1AA">Pull requests</text>
   <text x="440" y="108" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F4F5" text-anchor="end">0</text>
@@ -15,7 +15,7 @@
   <text x="440" y="128" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F4F5" text-anchor="end">0</text>
   <circle cx="30" cy="143" r="3" fill="#DC2626"/>
   <text x="42" y="148" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A1A1AA">Public repositories</text>
-  <text x="440" y="148" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F4F5" text-anchor="end">63</text>
+  <text x="440" y="148" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F4F5" text-anchor="end">64</text>
   <circle cx="30" cy="163" r="3" fill="#DC2626"/>
   <text x="42" y="168" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A1A1AA">Stars earned</text>
   <text x="440" y="168" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F4F5" text-anchor="end">9</text>
